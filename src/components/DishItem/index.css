@@ -1,0 +1,27 @@
+.dish-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.dish-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.dish-card p {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.custom-text {
+  color: #d63b3b;
+  font-size: 13px;
+}
+
+.not-available {
+  color: #999999;
+  font-size: 13px;
+}
